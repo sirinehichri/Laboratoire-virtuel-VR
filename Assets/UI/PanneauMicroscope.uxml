@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/PanneauMicroscope.uss" />
+    <ui:VisualElement name="RacinePanneau" class="racine" picking-mode="Ignore">
+        <ui:VisualElement name="MasqueOculaire" class="masque" picking-mode="Ignore" style="display: none;" />
+        <ui:VisualElement name="OculaireImage" class="oculaire" picking-mode="Ignore" />
+        <ui:VisualElement name="PanneauCommandes" class="panneau">
+            <ui:Label text="MICROSCOPE CONTROL" name="TitrePanneau" class="titre" />
+            <ui:Label text="Observation biologique" name="SousTitrePanneau" class="sous-titre" />
+            <ui:VisualElement name="RangeeObjectifs" class="rangee">
+                <ui:Button text="X4" name="Bouton4x" class="bouton" />
+                <ui:Button text="X10" name="Bouton10x" class="bouton" />
+                <ui:Button text="X40" name="Bouton40x" class="bouton" />
+            </ui:VisualElement>
+            <ui:Label text="Grossissement : X4 (4x)" name="NiveauGrossissement" class="sous-titre" />
+            <ui:VisualElement name="RangeeZoom" class="rangee">
+                <ui:Button text="Zoom -" name="BoutonZoomMoins" class="bouton" />
+                <ui:Button text="Zoom +" name="BoutonZoomPlus" class="bouton" />
+                <ui:Button text="Centrer" name="BoutonRecentrer" class="bouton" />
+            </ui:VisualElement>
+            <ui:Label text="Aucune bactérie observée." name="InfoBacteries" class="message" />
+            <ui:Button text="Créer un échantillon" name="BoutonCreerEchantillon" class="bouton" />
+            <ui:Button text="Supprimer l'échantillon" name="BoutonSupprimerEchantillon" class="bouton bouton-danger" />
+            <ui:Button text="Quitter l'observation" name="BoutonQuitter" class="bouton" />
+        </ui:VisualElement>
+        <ui:VisualElement name="PanneauScenario" class="panneau panneau-scenario">
+            <ui:Label text="Étape 1/7 : Introduction" name="EtapeScenario" class="titre" />
+            <ui:Label text="" name="MessageScenario" class="message" />
+            <ui:VisualElement name="RangeeScenario" class="rangee">
+                <ui:Button text="Étape suivante" name="BoutonScenarioSuivant" class="bouton" />
+                <ui:Button text="Recommencer" name="BoutonScenarioRecommencer" class="bouton bouton-danger" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

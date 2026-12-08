@@ -1,0 +1,36 @@
+.panneau {
+    width: 320px;
+    margin: 24px;
+    padding: 12px;
+    background-color: rgba(20, 24, 32, 0.88);
+    border-radius: 12px;
+}
+
+.titre {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+}
+
+.oculaire {
+    width: 280px;
+    height: 280px;
+    align-self: center;
+    margin-bottom: 10px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 140px;
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.rangee {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.bouton {
+    flex-grow: 1;
+    height: 36px;
+    margin: 2px;
+}

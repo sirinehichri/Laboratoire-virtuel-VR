@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="PanneauMicroscope.uss" />
+    <ui:VisualElement name="PanneauMicroscope" class="panneau">
+        <ui:Label text="Microscope" class="titre" />
+        <ui:VisualElement name="OculaireImage" class="oculaire" />
+        <ui:VisualElement class="rangee">
+            <ui:Button name="Bouton4x" text="X4" class="bouton" />
+            <ui:Button name="Bouton10x" text="X10" class="bouton" />
+            <ui:Button name="Bouton40x" text="X40" class="bouton" />
+        </ui:VisualElement>
+        <ui:VisualElement class="rangee">
+            <ui:Button name="BoutonCreerEchantillon" text="Créer échantillon" class="bouton" />
+            <ui:Button name="BoutonSupprimerEchantillon" text="Supprimer échantillon" class="bouton" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

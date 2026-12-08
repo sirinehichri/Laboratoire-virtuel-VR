@@ -1,0 +1,102 @@
+.racine {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.oculaire {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 420px;
+    height: 420px;
+    margin-left: -210px;
+    margin-top: -210px;
+    border-radius: 210px;
+    overflow: hidden;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.panneau {
+    position: absolute;
+    right: 24px;
+    bottom: 24px;
+    width: 300px;
+    padding: 14px;
+    background-color: rgba(15, 30, 45, 0.88);
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: rgba(120, 190, 230, 0.6);
+}
+
+.titre {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: rgb(150, 220, 255);
+    -unity-text-align: middle-center;
+    margin-bottom: 2px;
+}
+
+.sous-titre {
+    font-size: 13px;
+    color: rgb(200, 215, 225);
+    -unity-text-align: middle-center;
+    margin-bottom: 8px;
+}
+
+.rangee {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.bouton {
+    height: 36px;
+    margin: 4px 3px;
+    font-size: 14px;
+    color: white;
+    background-color: rgb(30, 100, 140);
+    border-radius: 8px;
+    border-width: 0;
+}
+
+.bouton:hover {
+    background-color: rgb(45, 130, 180);
+}
+
+.rangee > .bouton {
+    flex-grow: 1;
+}
+
+.bouton-danger {
+    background-color: rgb(150, 50, 50);
+}
+
+.bouton-danger:hover {
+    background-color: rgb(190, 70, 70);
+}
+
+.message {
+    font-size: 13px;
+    white-space: normal;
+    color: rgb(220, 230, 240);
+    margin-top: 2px;
+    margin-bottom: 6px;
+}
+
+.panneau-scenario {
+    right: 24px;
+    top: 24px;
+    bottom: auto;
+    width: 340px;
+}
+
+.masque {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.93);
+}
